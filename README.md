@@ -42,5 +42,4 @@ A beginner-friendly shopping cart application built with React. Users can browse
 - Conditional rendering
 
 ## Live Demo
-
-Add your Vercel deployment link here after deployment.
+   👉 https://supercart-if8b.vercel.app/

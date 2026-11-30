@@ -1,45 +1,69 @@
-# SuperCart – Simple Shopping Cart
+# SuperCart
 
-A beginner-friendly shopping cart application built with React. Users can browse a small product list, add products to their cart, remove products, and view the total price.
+A simple shopping cart application built with React.
+
+This project allows users to browse products, add products to their cart, remove items and check the total price.
 
 ## Features
 
-- View a list of products
-- Add products to the cart
-- Prevent the same product from being added twice
-- Remove products from the cart
-- View the cart total
-- Responsive layout for mobile and desktop screens
+- View available products
+- Display product details
+- Add products to cart
+- Remove products from cart
+- View cart items
+- Calculate the total price
 
-## Technologies Used
+## Built with
 
-- React.js
+- React
 - JavaScript
 - HTML
 - CSS
-- Vite
 
-## Run Locally
+## Run locally
 
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open the terminal and run:
+1. Install Node.js.
+2. Clone or download this repository.
+3. Open the project folder in VS Code.
+4. Open the terminal.
+5. Run:
 
-   ```bash
-   npm install
-   npm run dev
-   ```
+```bash
+npm install
+npm run dev
+```
 
-4. Open the local address shown in the terminal.
+The app will open at the local URL shown in the terminal.
 
-## Concepts Practised
+## What I practised
 
-- React components and props
-- `useState` for cart state
-- `map()` to display products
-- `filter()` to remove products
-- `reduce()` to calculate the cart total
-- Conditional rendering
+- React function components
+- `useState` for managing cart data
+- Passing data between components using props
+- Using `map()` to display products
+- Adding and removing cart items
+- Calculating the total price
+- Handling user interactions
 
-## Live Demo
-   👉 https://supercart-if8b.vercel.app/
+## Project structure
+
+```text
+supercart/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## 🌐 Live Demo
+
+👉 https://supercart-tt3v.vercel.app/
+
+## Note
+
+This is a learning project created while practising React. It demonstrates basic product listing and shopping cart functionality.
